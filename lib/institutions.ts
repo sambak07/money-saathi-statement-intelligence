@@ -1,0 +1,40 @@
+export const institutions = [
+  { name: 'Bank of Bhutan', aliases: ['BOB'] },
+  { name: 'Bhutan National Bank', aliases: ['BNB', 'BNBL'] },
+  { name: 'Druk PNB Bank', aliases: ['DPNBL'] },
+  { name: 'Bhutan Development Bank', aliases: ['BDBL'] },
+  { name: 'T Bank', aliases: [] },
+  { name: 'DK Bank', aliases: ['DK Limited'], verify: true },
+  { name: 'RICBL', aliases: [] },
+  { name: 'Bhutan Insurance Limited', aliases: ['BIL'] },
+  { name: 'NPPF', aliases: [] },
+  { name: 'RENEW Microfinance', aliases: [] },
+  { name: 'Microfinance Bhutan Pvt. Ltd.', aliases: ['MBPL'] },
+  { name: 'BAOWE Pelzing', aliases: [] },
+  { name: 'Tarayana Microfinance', aliases: [] },
+  { name: 'Bhutan Care Credit Ltd.', aliases: ['BCCL'] },
+  { name: 'RMA', aliases: [] },
+  { name: 'DRC', aliases: ['Tax'] },
+  { name: 'RSEBL', aliases: [] },
+  { name: 'Generic institution', aliases: [] }
+];
+
+export const accountTypes = [
+  'Savings',
+  'Salary',
+  'Current',
+  'Business current',
+  'Overdraft',
+  'Cash credit',
+  'Loan',
+  'FD',
+  'RD',
+  'Microfinance loan',
+  'Member savings',
+  'Insurance premium',
+  'Pension/provident',
+  'Tax payment',
+  'RTGS',
+  'Foreign payment',
+  'Generic'
+];
