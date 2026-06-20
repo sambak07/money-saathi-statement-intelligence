@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-brand-50 text-slate-900; }
+.main-wrap { @apply max-w-6xl mx-auto p-4 space-y-4; }
+.card { @apply rounded-lg bg-white p-4 border border-slate-200; }
